@@ -8,8 +8,8 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 
 # [@Aurel-Charles](https://github.com/Aurel-Charles)
 
-![aurel-charles pibooth](images/aurel-charles.jpg)
+![aurel-charles pibooth](images/aurel-charles.jpg "Aurel-Charles pibooth")
 
 # [@jasharrar](https://github.com/jasharrar)
 
-[![jasharrar pibooth](images/jasharrar.png)](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47)
+[![jasharrar pibooth](images/jasharrar.png)](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47 "jasharrar pibooth")
