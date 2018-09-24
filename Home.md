@@ -8,7 +8,7 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 
 # [@Aurel-Charles](https://github.com/Aurel-Charles)
 
-[![aurel-charles pibooth](images/aurel-charles.jpg)]
+![aurel-charles pibooth](images/aurel-charles.jpg)
 
 # [@jasharrar](https://github.com/jasharrar)
 
