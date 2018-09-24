@@ -4,12 +4,12 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 
 # [@werdeil](https://github.com/werdeil)
 
-[![werdeil pibooth](https://youtu.be/yFHqDGvck6Q/0.jpg)](https://youtu.be/yFHqDGvck6Q "werdeil pibooth")
+[![werdeil pibooth](https://github.com/werdeil/pibooth.wiki/images/werdeil.png)](https://youtu.be/yFHqDGvck6Q "werdeil pibooth")
 
-# @Aurel-Charles
+# [@Aurel-Charles](https://github.com/Aurel-Charles)
 
-<img src="https://user-images.githubusercontent.com/35420604/45514757-8e05d080-b7a6-11e8-9a53-4406a7fba098.JPG" width="500">
+[![aurel-charles pibooth](https://github.com/werdeil/pibooth.wiki/images/aurel-charles.jpg)]
 
-# @jasharrar
+# [@jasharrar](https://github.com/jasharrar)
 
-[![IMAGE ALT TEXT HERE](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47/0.jpg)](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47)
+[![jasharrar pibooth](https://github.com/werdeil/pibooth.wiki/images/jasharrar.png)](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47)
