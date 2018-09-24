@@ -1,6 +1,6 @@
 Welcome ``pibooth`` users!
 
-You can find on this page several photobooth made using ``pibooth``. Please feel free to share your own realization by adding pictures or videos to the issue #42.
+You can find on this page several photobooth made using ``pibooth``. Please feel free to share your own realization by adding pictures or videos to the issue [#42](https://github.com/werdeil/pibooth/issues/42).
 
 # @werdeil
 
