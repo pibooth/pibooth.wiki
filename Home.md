@@ -13,3 +13,7 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 # [@jasharrar](https://github.com/jasharrar)
 
 [![jasharrar photobooth](images/jasharrar.png)](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47 "jasharrar photobooth")
+
+# [@thifi](https://github.com/thifi)
+
+![thifi photobooth](images/thifi.jpg "thifi photobooth")
