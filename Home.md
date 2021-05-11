@@ -17,3 +17,7 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 # [@thifi](https://github.com/thifi)
 
 [![thifi photobooth](images/thifi.png)](https://www.dropbox.com/sh/3suovagm3uizh90/AACXiAlKOYQA-NPyAQo7YzhWa?dl=0 "thifi photobooth")
+
+# [@TheSuperpapi](https://github.com/TheSuperpapi)
+
+[![TheSuperpapi photobooth](images/thesuperpapi.png)](https://user-images.githubusercontent.com/58975393/93173418-c42b1180-f72c-11ea-8652-8acfc1988244.jpg "TheSuperpapi photobooth")
