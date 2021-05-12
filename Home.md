@@ -21,3 +21,7 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 # [@TheSuperpapi](https://github.com/TheSuperpapi)
 
 ![TheSuperpapi photobooth](images/thesuperpapi.jpg "TheSuperpapi photobooth")
+
+# [@Eddy-1980](https://github.com/Eddy-1980)
+
+![Eddy-1980 photobooth](images/eddy-1980.jpg "Eddy-1980 photobooth")
