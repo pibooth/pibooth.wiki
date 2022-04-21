@@ -12,7 +12,7 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 
 # [@jasharrar](https://github.com/jasharrar)
 
-[![jasharrar photobooth](images/jasharrar.png)](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47 "jasharrar photobooth")
+[![jasharrar photobooth](images/jasharrar.jpg)](https://www.instagram.com/p/BnmO5Lmni1n/?utm_source=ig_share_sheet&igshid=6rxp83eq3j47 "jasharrar photobooth")
 
 # [@thifi](https://github.com/thifi)
 
@@ -25,3 +25,11 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 # [@Eddy-1980](https://github.com/Eddy-1980)
 
 ![Eddy-1980 photobooth](images/eddy-1980.jpg "Eddy-1980 photobooth")
+
+# [@mattdsteele](https://github.com/mattdsteele)
+
+![mattdsteele photobooth](images/mattdsteele.png "mattdsteele photobooth")
+
+# [@dteplov182](https://github.com/dteplov182)
+
+![dteplov182 photobooth](images/dteplov182.png "dteplov182 photobooth")
