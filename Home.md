@@ -33,3 +33,11 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 # [@dteplov182](https://github.com/dteplov182)
 
 ![dteplov182 photobooth](images/dteplov182.png "dteplov182 photobooth")
+
+# [@twisterrm](https://github.com/twisterrm)
+
+![twisterrm photobooth](images/twisterrm.jpg "twisterrm photobooth")
+
+# [@dominiquegrota](https://github.com/dominiquegrota)
+
+![dominiquegrota photobooth](images/dominiquegrota.png "dominiquegrota photobooth")
