@@ -41,3 +41,23 @@ You can find on this page several photobooth made using ``pibooth``. Please feel
 # [@dominiquegrota](https://github.com/dominiquegrota)
 
 ![dominiquegrota photobooth](images/dominiquegrota.png "dominiquegrota photobooth")
+
+# [@jeyremy](https://github.com/jeyremy)
+
+![jeyremy photobooth](images/jeyremy.jpg "jeyremy photobooth")
+
+# [@laurammiller](https://github.com/laurammiller)
+
+![laurammiller photobooth](images/laurammiller.jpg "laurammiller photobooth")
+
+# [@mhilcher](https://github.com/mhilcher)
+
+![mhilcher photobooth](images/mhilcher.jpg "mhilcher photobooth")
+
+# [@peteoheat](https://github.com/peteoheat)
+
+![peteoheat photobooth](images/peteoheat.jpg "peteoheat photobooth")
+
+# [@xovooth](https://github.com/xovooth)
+
+![xovooth photobooth](images/xovooth.jpg "xovooth photobooth")
